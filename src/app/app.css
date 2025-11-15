@@ -1,0 +1,24 @@
+nav{
+    display: flex;
+    background-color: darkblue;
+    padding: 0.5em; 
+    margin: 0.5em; 
+}
+nav a {
+    text-decoration: none;
+    background-color: rgb(245, 61, 61);
+    color: black;
+    padding: 0.3em;
+    border-radius: 0.2em;
+}
+nav a:haver{
+    background-color: yellow;
+    color: blue;
+}
+section{
+    background-color: rgb(40, 82, 119);
+    border-radius: 0.1em;
+    padding: 0.3em;
+    min-height: 50vh;
+    margin: 04em;
+}
